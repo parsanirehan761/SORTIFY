@@ -44,3 +44,25 @@ src/
 ## Correctness notes
 
 The algorithm tests cover empty and one-element inputs, duplicates, negative values, reverse-ordered values, and the non-comparison algorithms' counters. `npm test` and the production build should pass before publishing changes. Tests increase confidence but cannot prove correctness for every possible input or browser.
+
+
+
+
+# add image for checkout my website and my idea's
+1. Dashboard
+   <img width="1891" height="896" alt="Screenshot 2026-12-04 114612" src="https://github.com/user-attachments/assets/dff592ee-f49a-4e66-a189-eeb45659ff74" />
+2. Algorithms
+   <img width="1907" height="900" alt="Screenshot 2026-12-04 114623" src="https://github.com/user-attachments/assets/903013d2-93f9-455c-b447-d7f53b94fd81" />
+3. Compare
+   <img width="1900" height="922" alt="Screenshot 2026-12-04 114634" src="https://github.com/user-attachments/assets/080df0f3-e427-4b08-92b0-1193bbc79639" />
+4. Learn
+   <img width="1900" height="922" alt="Screenshot 2026-12-04 114646" src="https://github.com/user-attachments/assets/88d3b74d-15a3-464f-bf9f-ff13beccab2a" />
+5. Practice 100 q/A
+   <img width="1892" height="895" alt="Screenshot 2026-12-04 114659" src="https://github.com/user-attachments/assets/53adedf4-5d36-4ee6-a77d-59cba17da412" />
+6. Ask bot
+   <img width="1892" height="902" alt="Screenshot 2026-12-04 114712" src="https://github.com/user-attachments/assets/595be5dd-0c1b-49b4-868d-4b0188786982" />
+7. Compiler
+   <img width="1907" height="897" alt="Screenshot 2026-12-04 114735" src="https://github.com/user-attachments/assets/e703c37e-57f6-4d36-9bd3-f2b130e76d5d" />
+8. Challenges
+   <img width="1917" height="906" alt="Screenshot 2026-12-04 114749" src="https://github.com/user-attachments/assets/2536e102-ff13-4483-92ad-b39817b372f9" />
+
